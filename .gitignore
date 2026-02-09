@@ -15,5 +15,92 @@ out/
 .classpath
 .factorypath
 
-# Ignore Gradle build output directory
-build
+**/generated/
+generated/*
+**/out/
+
+##############################
+## Vaadin Frontend Generated Files
+##############################
+
+# Generated frontend resources (DO NOT COMMIT)
+frontend/generated/
+**/frontend/generated/
+
+# Generated theme files
+frontend/themes/**/styles.css
+frontend/themes/**/styles.css.map
+
+# Build outputs
+frontend/index.html
+frontend/index.ts
+frontend/vite-devmode.ts
+
+# TypeScript generated
+frontend/types.d.ts
+tsconfig.json
+types.d.ts
+
+# Vite/Webpack generated
+vite.generated.ts
+webpack.generated.js
+vite.config.ts.timestamp-*
+
+# Dev bundle
+src/main/dev-bundle/
+src/main/bundles/
+dev-bundle/
+
+# Vaadin internal
+.vaadin/
+**/vaadin/
+
+##############################
+## Node/NPM (Frontend)
+##############################
+node_modules/
+**/node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+.pnpm-store/
+
+# Build artifacts
+dist/
+build/
+
+##############################
+## Vaadin Frontend Generated Files
+##############################
+
+# Servicio frontend específico
+services/front/frontend/generated/
+
+# O si tienes múltiples servicios Vaadin
+services/*/frontend/generated/
+
+# Archivos generados en cualquier servicio
+services/front/frontend/index.html
+services/front/frontend/index.ts
+services/front/frontend/vite-devmode.ts
+services/front/frontend/types.d.ts
+services/front/vite.generated.ts
+services/front/webpack.generated.js
+services/front/tsconfig.json
+services/front/types.d.ts
+
+# Dev bundles
+services/front/src/main/dev-bundle/
+services/front/src/main/bundles/
+
+# Vaadin internal
+services/front/.vaadin/
+
+##############################
+## Node modules en servicios
+##############################
+services/front/node_modules/
+services/front/package-lock.json
+services/front/pnpm-lock.yaml
+frontend/generated/**
+
